@@ -1,23 +1,23 @@
 {
   "files": {
-    "main.css": "/static/css/main.c4116087.css",
-    "main.js": "/static/js/main.f5e23568.js",
-    "static/media/10 (10).png": "/static/media/10 (10).beb33a99db8b9a59513e.png",
-    "static/media/10 (8).png": "/static/media/10 (8).91d54ab787873b477758.png",
-    "static/media/10 (3).png": "/static/media/10 (3).1e551bde7dedd9a8078d.png",
-    "static/media/10 (4).png": "/static/media/10 (4).5476b546c514f5ce1f45.png",
-    "static/media/10 (2).png": "/static/media/10 (2).404dc2b38aadaffa7ac6.png",
-    "static/media/10 (9).png": "/static/media/10 (9).90a2aacbbc3dd52a2a39.png",
-    "static/media/10 (6).png": "/static/media/10 (6).08821e472acd07557bf1.png",
-    "static/media/10 (7).png": "/static/media/10 (7).f25a651f9fe3398b63f8.png",
-    "static/media/10 (1).png": "/static/media/10 (1).d8de830b153c9e0837e5.png",
-    "static/media/10 (5).png": "/static/media/10 (5).5677a683ab928a027e82.png",
-    "index.html": "/index.html",
-    "main.c4116087.css.map": "/static/css/main.c4116087.css.map",
-    "main.f5e23568.js.map": "/static/js/main.f5e23568.js.map"
+    "main.css": "/shop-react-tailwindcss/static/css/main.c4116087.css",
+    "main.js": "/shop-react-tailwindcss/static/js/main.0394ea9d.js",
+    "static/media/10 (10).png": "/shop-react-tailwindcss/static/media/10 (10).beb33a99db8b9a59513e.png",
+    "static/media/10 (8).png": "/shop-react-tailwindcss/static/media/10 (8).91d54ab787873b477758.png",
+    "static/media/10 (3).png": "/shop-react-tailwindcss/static/media/10 (3).1e551bde7dedd9a8078d.png",
+    "static/media/10 (4).png": "/shop-react-tailwindcss/static/media/10 (4).5476b546c514f5ce1f45.png",
+    "static/media/10 (2).png": "/shop-react-tailwindcss/static/media/10 (2).404dc2b38aadaffa7ac6.png",
+    "static/media/10 (9).png": "/shop-react-tailwindcss/static/media/10 (9).90a2aacbbc3dd52a2a39.png",
+    "static/media/10 (6).png": "/shop-react-tailwindcss/static/media/10 (6).08821e472acd07557bf1.png",
+    "static/media/10 (7).png": "/shop-react-tailwindcss/static/media/10 (7).f25a651f9fe3398b63f8.png",
+    "static/media/10 (1).png": "/shop-react-tailwindcss/static/media/10 (1).d8de830b153c9e0837e5.png",
+    "static/media/10 (5).png": "/shop-react-tailwindcss/static/media/10 (5).5677a683ab928a027e82.png",
+    "index.html": "/shop-react-tailwindcss/index.html",
+    "main.c4116087.css.map": "/shop-react-tailwindcss/static/css/main.c4116087.css.map",
+    "main.0394ea9d.js.map": "/shop-react-tailwindcss/static/js/main.0394ea9d.js.map"
   },
   "entrypoints": [
     "static/css/main.c4116087.css",
-    "static/js/main.f5e23568.js"
+    "static/js/main.0394ea9d.js"
   ]
 }
