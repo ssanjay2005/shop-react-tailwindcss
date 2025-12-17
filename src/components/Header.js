@@ -11,10 +11,8 @@ export default function Header() {
 
         {/* Logo */}
         <div className="flex flex-col leading-none">
-          <span className="text-blue-600 font-bold text-xl">ChatBox</span>
-          <span className="text-xs text-gray-500">
-            Explore <span className="text-yellow-500 font-semibold">Plus</span>
-          </span>
+          <span className="text-blue-600 font-bold text-xl">SHOP</span>
+         
         </div>
 
         {/* Search Bar */}
