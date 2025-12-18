@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/shop-react-tailwindcss/static/css/main.c4116087.css",
-    "main.js": "/shop-react-tailwindcss/static/js/main.0394ea9d.js",
+    "main.css": "/shop-react-tailwindcss/static/css/main.3d7031ac.css",
+    "main.js": "/shop-react-tailwindcss/static/js/main.419d8c1b.js",
     "static/media/10 (10).png": "/shop-react-tailwindcss/static/media/10 (10).beb33a99db8b9a59513e.png",
     "static/media/10 (8).png": "/shop-react-tailwindcss/static/media/10 (8).91d54ab787873b477758.png",
     "static/media/10 (3).png": "/shop-react-tailwindcss/static/media/10 (3).1e551bde7dedd9a8078d.png",
@@ -13,11 +13,11 @@
     "static/media/10 (1).png": "/shop-react-tailwindcss/static/media/10 (1).d8de830b153c9e0837e5.png",
     "static/media/10 (5).png": "/shop-react-tailwindcss/static/media/10 (5).5677a683ab928a027e82.png",
     "index.html": "/shop-react-tailwindcss/index.html",
-    "main.c4116087.css.map": "/shop-react-tailwindcss/static/css/main.c4116087.css.map",
-    "main.0394ea9d.js.map": "/shop-react-tailwindcss/static/js/main.0394ea9d.js.map"
+    "main.3d7031ac.css.map": "/shop-react-tailwindcss/static/css/main.3d7031ac.css.map",
+    "main.419d8c1b.js.map": "/shop-react-tailwindcss/static/js/main.419d8c1b.js.map"
   },
   "entrypoints": [
-    "static/css/main.c4116087.css",
-    "static/js/main.0394ea9d.js"
+    "static/css/main.3d7031ac.css",
+    "static/js/main.419d8c1b.js"
   ]
 }
