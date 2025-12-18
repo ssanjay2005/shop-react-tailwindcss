@@ -1,4 +1,4 @@
-// ✅ IMPORTS MUST BE AT THE TOP
+
 import img1 from "../assets/10 (1).png";
 import img2 from "../assets/10 (2).png";
 import img3 from "../assets/10 (3).png";
@@ -13,7 +13,7 @@ import img10 from "../assets/10 (10).png";
 export default function CategoryGrid({ onSelect }) {
   const items = [
     {
-      img: img1,
+      img: img2,
       title: "Monitor",
       subtitle: "From ₹8,279",
       price: "₹8,279",
@@ -21,7 +21,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "Full HD Monitor | Eye Care | Slim Bezel Design",
     },
     {
-      img: img2,
+      img: img3,
       title: "Mirrorless Camera",
       subtitle: "Shop Now!",
       price: "₹42,999",
@@ -29,7 +29,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "24MP | 4K Video | Compact & Lightweight",
     },
     {
-      img: img3,
+      img: img9,
       title: "Smartwatch",
       subtitle: "From ₹1,399",
       price: "₹1,399",
@@ -37,7 +37,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "Fitness Tracking | Long Battery Life",
     },
     {
-      img: img4,
+      img: img5,
       title: "Headphones",
       subtitle: "Grab Now",
       price: "₹2,499",
@@ -45,7 +45,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "Noise Cancellation | Deep Bass",
     },
     {
-      img: img5,
+      img: img6,
       title: "Printer",
       subtitle: "From ₹2,336",
       price: "₹2,336",
@@ -53,7 +53,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "Inkjet & Laser | Home & Office Use",
     },
     {
-      img: img6,
+      img: img7,
       title: "Laptop",
       subtitle: "From ₹29,999",
       price: "₹29,999",
@@ -61,7 +61,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "Intel / Ryzen | SSD | Lightweight",
     },
     {
-      img: img7,
+      img: img8,
       title: "Camera",
       subtitle: "Explore",
       price: "₹18,999",
@@ -69,7 +69,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "DSLR & Mirrorless | High Clarity",
     },
     {
-      img: img8,
+      img: img4,
       title: "Smart Watches",
       subtitle: "From ₹999",
       price: "₹999",
@@ -77,7 +77,7 @@ export default function CategoryGrid({ onSelect }) {
       desc: "Health Tracking | Stylish Design",
     },
     {
-      img: img9,
+      img: img1,
       title: "Earbuds",
       subtitle: "Best Deals",
       price: "₹1,299",
@@ -95,7 +95,7 @@ export default function CategoryGrid({ onSelect }) {
   ];
 
   return (
-    <section className="bg-white p-6">
+    <section className="bg-white-100 p-6">
       <div className="grid grid-cols-2 md:grid-cols-5 gap-6">
         {items.map((item, index) => (
           <div

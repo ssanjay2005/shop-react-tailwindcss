@@ -6,32 +6,39 @@ import CategoryGrid from "./components/CategoryGrid";
 import PromoBannerGrid from "./components/PromoBannerGrid";
 import Footer from "./components/Footer";
 import ProductDetails from "./components/ProductDetails";
+import Whitelisted from "./components/whitelisted";
+import Login from "./components/Login";
 
 function App() {
   const [selectedProduct, setSelectedProduct] = useState(null);
+  const [showLogin, setShowLogin] = useState(false); 
 
   return (
     <div className="App">
-      <Header />
+  
+      <Header onLoginClick={() => setShowLogin(true)} />
 
-      {/* Show grids ONLY when no product is selected */}
+      
       {!selectedProduct && (
         <>
           <CategoryGrid onSelect={setSelectedProduct} />
-
-          <PromoBannerGrid onSelect={setSelectedProduct} />
+        <PromoBannerGrid onSelect={setSelectedProduct} />
+          <Whitelisted onSelect={setSelectedProduct} />
         </>
       )}
-
-      {/* Show product details on click */}
+     
       {selectedProduct && (
         <ProductDetails
-          product={selectedProduct}
+      product={selectedProduct}
           onBack={() => setSelectedProduct(null)}
         />
       )}
 
-      <Footer />
+      {!selectedProduct && <Footer />}
+
+        {showLogin && (
+        <Login onClose={() => setShowLogin(false)} />
+      )}
     </div>
   );
 }

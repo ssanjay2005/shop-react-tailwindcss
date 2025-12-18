@@ -1,7 +1,9 @@
-export default function Footer() {
+export default function Footer({ hide = false }) {
+  if (hide) return null;
+
   return (
-    <footer className="fixed bottom-0 left-0 w-full bg-black text-gray-400 text-sm py-3 text-center z-50">
-      © 2007 Shop.com
+    <footer className="bottom-0 left-0 w-full bg-black text-gray-400 text-sm py-3 text-center z-50">
+      © Shop.com
     </footer>
   );
 }

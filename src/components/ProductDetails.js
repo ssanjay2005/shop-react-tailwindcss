@@ -4,7 +4,7 @@ export default function ProductDetails({ product, onBack }) {
   return (
     <div className="p-8 flex flex-col md:flex-row gap-10 bg-white">
       
-      {/* Image */}
+ 
       <div className="md:w-1/2 flex justify-center">
         <img
           src={product.img}
@@ -13,13 +13,13 @@ export default function ProductDetails({ product, onBack }) {
         />
       </div>
 
-      {/* Info */}
+    
       <div className="md:w-1/2">
         <h1 className="text-2xl font-semibold">
           {product.title}
         </h1>
 
-        {/* ✅ PRICE FIX */}
+      
         <p className="text-green-600 text-3xl font-bold mt-2">
           {product.price || product.offer}
         </p>
@@ -43,7 +43,9 @@ export default function ProductDetails({ product, onBack }) {
         >
           ← Back to categories
         </button>
+        
       </div>
+      
     </div>
   );
 }

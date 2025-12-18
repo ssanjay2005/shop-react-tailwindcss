@@ -15,21 +15,6 @@ export default function PromoBannerGrid() {
       title: "Trendy kurta sets",
       offer: "Min. 70% Off",
     },
-    {
-      brand: "SAFARI",
-      title: "Trolley bags",
-      offer: "Min. 80% Off",
-    },
-    {
-      brand: "FOSSIL / CASIO",
-      title: "Premium watches",
-      offer: "Up to 55% Off",
-    },
-    {
-      brand: "PUMA / ADIDAS",
-      title: "Sports shoes, sneakers",
-      offer: "Min. 70% Off",
-    },
   ];
 
   return (
